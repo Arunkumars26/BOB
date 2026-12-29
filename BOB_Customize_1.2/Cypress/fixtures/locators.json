@@ -1,0 +1,164 @@
+{
+    "loginPage": {
+      "companynameInput": ":nth-child(1) > .form-control",
+      "ClickonCompanyName": "#ngb-typeahead-0-0 > .ng-tns-c2165878437-0",
+      "usernameInput": "input[placeholder='Enter user name / Email ID']",
+      "passwordInput": "input[placeholder='Password']",
+      "signinButton": ".btn",
+      "dashboard": ":nth-child(1) > .nav-item-hold > a > .nav-text",
+      "profile" : "span[class='name-width'] b",
+      "logoutButton" : "div[class='side-header-wrap ng-star-inserted'] li:nth-child(2) a:nth-child(1)"
+ 
+    },
+
+     
+    "AULoginPage":{
+      "AUusernameInput" : "input[placeholder='Enter user name / Email ID']",
+      "AUpasswordInput" : "body > app-root:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > auth-page:nth-child(2) > section:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(3) > form:nth-child(1) > fieldset:nth-child(1) > div:nth-child(2) > div:nth-child(3) > input:nth-child(3)",
+      "AUsighninBtn"    : "#submit"
+    },
+
+    "DigitalID" :{
+
+     "ClickOn_Digital_IdCard_Head":"li:nth-child(7) div:nth-child(1) a:nth-child(1) i:nth-child(1)",
+     "ClickOn_Digital_IdCard":"a[class='ng-star-inserted'] span"
+
+    },
+
+    "LiveBalance" :{
+
+      "Type_Customer_Name":":nth-child(1) > .form-group > .form-control",
+      "ClickOn_submit":".btn",
+      "Click_On_AccNumber":"tbody > :nth-child(1) > :nth-child(4) > a",
+      "ClickOn_CaseFinancials":"a[id='tab-selectbyid85-link'] span"
+
+
+    },
+
+    "LoginFront" :{
+
+      "companynameInput": ":nth-child(1) > .form-control",
+      "ClickonCompanyName": "#ngb-typeahead-0-0 > .ng-tns-c2165878437-0",
+      "usernameInput": "input[placeholder='Enter user name / Email ID']",
+      "passwordInput": "input[placeholder='Password']",
+      "signinButton": ".btn",
+      "dashboard": ":nth-child(1) > .nav-item-hold > a > .nav-text",
+      "profile" : "span[class='name-width'] b",
+      "logoutButton" : "div[class='side-header-wrap ng-star-inserted'] li:nth-child(2) a:nth-child(1)",
+
+      "ClickOn_AgencyStaff_Radio":"[value='password']",
+      "ClickOn_ResendOTP_Btn":".resend-otp-btn"
+
+
+    },
+
+      "DashboardPage" : {
+      "loanamountradiobtn"  : "#radios-0S",
+      "accountname" : "input[placeholder='Customer Name']",
+      "clickonsearchbtn" : "button[type='submit']",
+      "clickonaccountnumber"  : "tbody tr[class='ng-star-inserted'] td:nth-child(4) a:nth-child(1)",
+      "basicinfo" : "accordion-group[id='basicinfo'] button[type='button']",
+      "selectrightpartycontract"  : ".form-control.ng-valid.ng-touched.ng-dirty",
+      "selectdispositioncodegroup"  : ".form-control.ng-pristine.ng-valid.ng-touched",
+      "selectdispositioncode" : "select[formcontrolname='disCode']",
+      "creditcard_radiobtn" : "label[for='radios-1']",
+      "creditcardnumber"  : "input[placeholder='Credit Card Number']",
+      "search_btn"  : "button[type='submit']",
+      "dashboard": ":nth-child(1) > .nav-item-hold > a > .nav-text",
+      "loanaccount" : "#radios-0",
+      "customername" : ":nth-child(1) > .form-group > .form-control",
+      "customerID" : ":nth-child(5) > .form-group > .form-control",
+      "search" : "button[type='submit']",
+      "clickOnAccountNo" : "tbody > :nth-child(1) > :nth-child(4) > a",
+      "nextpage": "div[class='main-content-wrap sidenav-open'] li:nth-child(3) a:nth-child(1)"
+
+      
+
+    },
+
+    "reportsPage" : {
+      "clickOnReports" : ":nth-child(9) > .nav-item-hold > a",
+      "clickOnSupervisoryReports" : ":nth-child(11) > a.ng-star-inserted > span",
+      "productFilter" : "[heading='Product Filter'] > .panel > .panel-heading > .panel-title > .accordion-toggle",
+      "selectProductGroup" : ".panel-open > .panel > .panel-collapse > .panel-body > .row > :nth-child(1) > .form-group > .form-control",
+      "bucketFilter" : "[heading='Bucket Filter'] > .panel > .panel-heading > .panel-title > .accordion-toggle",
+      "selectBucket" : "[heading='Bucket Filter'] > .panel > .panel-collapse > .panel-body > .row > :nth-child(1) > .form-group > .form-control",
+      "geographyFilter" : "[heading='  Geography Filter'] > .panel > .panel-heading > .panel-title > .accordion-toggle",
+      "selectZone" : "[heading='  Geography Filter'] > .panel > .panel-collapse > .panel-body > .row > :nth-child(1) > .form-group > .form-control",
+      "generateReport" : ".col-md-12 > .btn"
+
+
+
+    },
+
+    "Reports":{
+
+      "Clickon_Reports":":nth-child(9) > .nav-item-hold > a > .nav-icon",
+      "ClickOn_X_Mark":".close",
+
+      "ClickOn_Supervisory_Reports":"body > app-root:nth-child(1) > div:nth-child(1) > div:nth-child(2) > app-navbar:nth-child(1) > div:nth-child(1) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(11) > a:nth-child(1) > span:nth-child(2)",
+      "ClickOn_Sup_ProductFilter":"[heading='Product Filter'] > .panel > .panel-heading > .panel-title > .accordion-toggle > .btn",
+      "Select_Product_Group":".panel-open > .panel > .panel-collapse > .panel-body > .row > :nth-child(1) > .form-group > .form-control",
+      "ClickOn_Sup_BucketFilter":"[heading='Bucket Filter'] > .panel > .panel-heading > .panel-title > .accordion-toggle > .btn",
+      "Select_BOM_Bucket":"[heading='Bucket Filter'] > .panel > .panel-collapse > .panel-body > .row > :nth-child(1) > .form-group > .form-control",
+      "ClickOn_Sup_GeographyFilter":"[heading='  Geography Filter'] > .panel > .panel-heading > .panel-title > .accordion-toggle > .btn",
+      "Select_Zone":"[heading='  Geography Filter'] > .panel > .panel-collapse > .panel-body > .row > :nth-child(1) > .form-group > .form-control",
+       "ClickOn_Generate_Btn":".col-md-12 > .btn",
+
+      "Select_TrailGap_ProductGroup":":nth-child(2) > :nth-child(1) > .form-control",
+      "Select_TrailGap_Product":":nth-child(2) > :nth-child(2) > .form-control",
+      "Select_TrailGap_SubProduct":":nth-child(3) > .form-control",
+      "Select_TrailGap_Bucket":":nth-child(8) > .form-control",
+      "Select_TrailGap_Zone":":nth-child(4) > .form-control",
+      "Select_TrailGap_Region":":nth-child(5) > .form-control",
+      "Select_TrailGap_State":":nth-child(6) > .form-control",
+      "Select_TrailGap_City":":nth-child(7) > .form-control",
+      "ClickOn_TrailGap_GenerateBtn":".form-group > [type='button']",
+
+      "Select_TrailIntensity_ProductGroup":":nth-child(2) > :nth-child(1) > .form-control",
+      "Select_TrailIntensity_Product":":nth-child(2) > :nth-child(2) > .form-control",
+      "Select_TrailIntensity_SubProduct":":nth-child(3) > .form-control",
+      "Select_TrailIntensity_Bucket":":nth-child(8) > .form-control",
+      "Select_TrailIntensity_Zone":":nth-child(4) > .form-control",
+      "Select_TrailIntensity_Region":":nth-child(5) > .form-control",
+      "Select_TrailIntensity_State":":nth-child(6) > .form-control",
+      "Select_TrailIntensity_City":":nth-child(7) > .form-control",
+      "ClickOn_TrailIntensity_GenerateBtn":".form-group > [type='button']",
+
+      "Select_Performance_ProductGroup":":nth-child(2) > :nth-child(1) > .form-control",
+      "Select_Performance_Product":":nth-child(2) > :nth-child(2) > .form-control",
+      "Select_Performance_SubProduct":":nth-child(3) > .form-control",
+      "Select_Performance_Bucket":":nth-child(8) > .form-control",
+      "Select_Performance_Zone":":nth-child(4) > .form-control",
+      "Select_Performance_Region":":nth-child(5) > .form-control",
+      "Select_Performance_State":":nth-child(6) > .form-control",
+      "Select_Performance_City":":nth-child(7) > .form-control",
+      "Type_Performance_Branch":":nth-child(3) > :nth-child(1) > .form-control",
+      "Type_Performance_StaffName":":nth-child(3) > :nth-child(2) > .form-control",
+      "ClickOn_Performance_GenerateBtn":".btn",
+      "ClickOn_Agency_Radio":"#reptypeRadio2",
+      "Type_Agency":":nth-child(3) > :nth-child(1) > .form-control",
+      "Type_agent":":nth-child(3) > :nth-child(2) > .form-control"
+
+    },
+
+    "Telecalling":{
+
+      "ClickOn_dashboard":":nth-child(1) > .nav-item-hold > a > .nav-icon",
+       "ClickOn_X_Mark":".close"
+
+
+    },
+
+    "Updatetrail":{
+
+      
+      "Type_Customer_Name":":nth-child(1) > .form-group > .form-control",
+      "ClickOn_submit":".btn",
+      "Click_On_AccNumber":"tbody > :nth-child(1) > :nth-child(4) > a",
+      "ClickOn_Updatetrail":".btn-group > span > .btn"
+
+    }
+
+   
+}
