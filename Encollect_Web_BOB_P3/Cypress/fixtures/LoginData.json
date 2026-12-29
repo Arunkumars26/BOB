@@ -1,0 +1,48 @@
+{
+  "login": {
+    "Companyname": "ENCollect",
+    "email": "staffautomationseven@yopmail.com",
+      "password": "123@qaQA"
+  },
+  "login1": {
+    "Companyname": "ENCollect",
+       "email": "staffautomationseven@yopmail.com",
+      "password": "123@qaQA"
+  },
+    "login2": {
+    "Companyname": "ENCollect",
+    "email": "BranchManager1@yopmail.com",
+    "password": "123@dkDK"
+  },
+   "login3": {
+    "Companyname": "ENCollect",
+    "email": "collectionsupervisoruat@yopmail.com",
+    "password": "123@dkDK"
+  },
+   "login4": {
+    "Companyname": "ENCollect",
+    "email": "CityCollectionHeaduat1@yopmail.com",
+    "password": "123@dkDK"
+  },
+   "login5": {
+    "Companyname": "ENCollect",
+    "email": "ProductCollectionHeaduat1@yopmail.com",
+    "password": "123@dkDK"
+  },
+   "login6": {
+    "Companyname": "ENCollect",
+    "email": "RegionalCollectionHeaduat1@yopmail.com",
+    "password": "123@dkDK"
+  },
+   "login7": {
+    "Companyname": "ENCollect",
+    "email": "zonalcollectionheaduat@yopmail.com",
+    "password": "123@qwQW"
+  },
+   "login8": {
+    "Companyname": "ENCollect",
+    "email": "staffautomationeleven@yopmail.com",
+    "password": "123@qwQW"
+  }
+
+}
