@@ -1,0 +1,48 @@
+{
+  "scripts": {
+    "test:group1": "cypress run --spec 'cypress/e2e/tests/AccountDetailsPageTest_*.cy.js'",
+    "test:group2": "cypress run --spec 'cypress/e2e/tests/AllocationPageTest_*.cy.js'",
+    "test:group3": "cypress run --spec 'cypress/e2e/tests/UserManagementPageTest_*.cy.js'",
+    "test:group4": "cypress run --spec 'cypress/e2e/tests/ReportsPageTest_*.cy.js'",
+    "test:group5": "cypress run --spec 'cypress/e2e/tests/Treatment1PageTest_*.cy.js'",
+    "test:group6": "cypress run --spec 'cypress/e2e/tests/ViewAccountDetailsPageTest_*.cy.js'",
+    "test:group7": "cypress run --spec 'cypress/e2e/tests/AllocationHistoryPageTest_*.cy.js'",
+    "test:group8": "cypress run --spec 'cypress/e2e/tests/TrailsPageTest_*.cy.js'",
+    "test:group9": "cypress run --spec 'cypress/e2e/tests/SystemSettingPageTest_*.cy.js'",
+    "test:group10": "cypress run --spec 'cypress/e2e/tests/DashboardPageTest_*.cy.js'",
+    "test:group11": "cypress run --spec 'cypress/e2e/tests/CommunicationPageTest_*.cy.js'",
+    "test:group12": "cypress run --spec 'cypress/e2e/tests/CreateSegmentationPageTest_*.cy.js'",
+    "test:group13": "cypress run --spec 'cypress/e2e/tests/LoginPageTest*.cy.js'",
+    "test:group14": "cypress run --spec 'cypress/e2e/tests/ClearTreatmentPageTest_*.cy.js'",
+    "test:group15": "cypress run --spec 'cypress/e2e/tests/CreateTreatmentPageTest_*.cy.js'",
+    "test:parallel": "npm-run-all --parallel test:group*"
+  },
+  "devDependencies": {
+    "@4tw/cypress-drag-drop": "^2.2.5",
+    "@cypress/xpath": "^2.0.3",
+    "cypress": "^14.3.2",
+    "cypress-drag-drop": "^1.1.1",
+    "cypress-file-upload": "^5.0.8",
+    "cypress-mochawesome-reporter": "^3.8.2",
+    "cypress-wait-until": "^3.0.1",
+    "install": "^0.13.0",
+    "npm-run-all": "^4.1.5",
+    "xlsx": "^0.18.5"
+  },
+  "dependencies": {
+    "csv-parse": "^5.5.6",
+    "csv-parser": "^3.0.0",
+    "csv-stringify": "^6.5.0",
+    "csv-writer": "^1.6.0",
+    "glob": "^10.3.12"
+  },
+  "name": "encollect_web",
+  "description": "",
+  "version": "1.0.0",
+  "main": "cypress.config.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "author": "",
+  "license": "ISC"
+}
