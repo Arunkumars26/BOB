@@ -67,7 +67,7 @@
       "department" : ".panel-body > .agent-detail > .history-table > #flip-scroll > .table > tbody > tr.ng-star-inserted > :nth-child(1) > .form-control",
       "designation" : ".panel-body > .agent-detail > .history-table > #flip-scroll > .table > tbody > tr.ng-star-inserted > :nth-child(2) > .form-control",
       "AuditandRisk" : "option[value='1: AuditandRisk']",
-      "bbrm" : ":nth-child(5) > .nav-link > span",
+      "bbrm" : ":nth-child(4) > .nav-link > span",
       "basebranch" : "#base-branch",
       "sprm" : "#spManager",
       "placeofwork" : ":nth-child(6) > .nav-link > span",
