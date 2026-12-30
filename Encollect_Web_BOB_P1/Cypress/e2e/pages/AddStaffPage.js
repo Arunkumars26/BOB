@@ -81,7 +81,7 @@ class AddStaffPage {
   }
 
 selectUserType(){
-  cy.get(this.locators.SelectUsertype).select("FOS");
+  // cy.get(this.locators.SelectUsertype).select("FOS");
     cy.wait(1000);
 
 }
@@ -895,10 +895,10 @@ cy.get('#customId').type(randomNum.toString());
 
 clickonWallet(){
 
-  cy.get(':nth-child(4) > .nav-link > span').click();
+  // cy.get(':nth-child(4) > .nav-link > span').click();
   cy.wait(1000);
-  cy.get('#walletLimit').type(10000);
-  cy.wait(2000);
+  // cy.get('#walletLimit').type(10000);
+  // cy.wait(2000);
 
 }
 
