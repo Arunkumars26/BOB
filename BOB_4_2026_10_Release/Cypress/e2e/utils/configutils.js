@@ -6,9 +6,10 @@ export const getBaseUrl = () => {
   return cy.fixture('config').then((config) => {
     // Modify the baseUrl based on the environment (QA or UAT)
     if (env === 'UAT') {
-      config.baseUrl = 'https://scbuat.sumeruentiger.com/web/#/dashboard'; // UAT URL
+      
+       config.baseUrl = 'https://enttest.sumeruentiger.com/bobf8/web/#/login'; // UAT URL
     } else {
-      config.baseUrl = 'https://scbuat.sumeruentiger.com/web/#/dashboard'; // QA URL
+      config.baseUrl = 'https://enttest.sumeruentiger.com/bobf8/web/#/login'; // QA URL
     }
    
     return config.baseUrl;

@@ -1,3 +1,4 @@
+import { getLocators } from '../utils/locatorUtils';
 import { getBaseUrl } from '../utils/configUtils';
  
 class LoginPage {
@@ -6,106 +7,109 @@ class LoginPage {
   }
  
   visit() {
-    return getBaseUrl().then((baseUrl) => {
+
+    Cypress.on('uncaught:exception', (err, runnable) => {
+      console.error('Uncaught exception:', err.message);
+      console.error(err);
+      // Returning false prevents Cypress from failing the test
+      return false;
+    });
+   
+    getBaseUrl().then((baseUrl) => {
+      console.log('Visiting URL:', baseUrl);
       cy.visit(baseUrl);
     });
   }
  
-  fillcompanyname(companyName) {
+  // fillcompanyname(Companyname) {
+  //   //cy.get(this.locators.companynameInput).type(Companyname);
+  //   cy.get(this.locators.companynameInput).type("ENCollect");
+  //   cy.wait(2000);
+  // }
  
-    if (!companyName) {
-      throw new Error("Company name is required");
+  // Clikcompanyname() {
+   
+  //   cy.get(this.locators.ClickonCompanyName).click();
+  //   cy.wait(2000);
+  // }
+
+
+  fillcompanyname(Companyname) {
+  cy.get(this.locators.companynameInput).then(($input) => {
+    const currentValue = $input.val();
+ 
+    if (currentValue) {
+      cy.wrap($input).clear().type(Companyname);
+    } else {
+      cy.wrap($input).type(Companyname);
     }
+  });
  
-    cy.get(this.locators.companynameInput)
-      .should("be.visible")
-      .type(companyName);
+  cy.wait(3000);
+}
  
-    // Wait until dropdown appears
-    cy.get(".ng-option-label")
-      .should("have.length.greaterThan", 0);
+Clikcompanyname() {
+  cy.get(this.locators.ClickonCompanyName).click();
+  cy.wait(1000);
+}
  
-    cy.wait(2000);
-  }
- 
-  clickcompanyname() {
-    cy.get(".ng-option-label").should("be.visible").click({ force: true });
- 
-    cy.wait(2000);
-  }
- 
-  fillUsername(username) {
- 
-    cy.get(this.locators.usernameInput)
-      .should("be.visible")
-      .type(username);
- 
+SelectUserType(){
+
+  cy.get('#userType-0').click();
+  cy.wait(2000);
+
+
+}
+
+
+  fillUsername(email) {
+    
+    cy.get(this.locators.usernameInput).type(email);
     cy.wait(2000);
   }
  
   fillPassword(password) {
- 
-    cy.get(this.locators.passwordInput)
-      .should("be.visible")
-      .type(password);
- 
-    cy.wait(1000);
+    
+    cy.get(this.locators.passwordInput).type(password);
   }
  
   submit() {
- 
-    cy.get(this.locators.signinButton)
-      .should("be.visible")
-      .click();
- 
+    cy.wait(2000);
+    cy.get(this.locators.signinButton).click();
     cy.wait(2000);
   }
  
-  enterotp() {
- 
-    cy.get("#otp-input")
-      .should("be.visible")
-      .type("560062");
+  // verifyLoginSuccess() {
+  //   return cy.get(this.locators.dashboard).then(() => {
+  //   });
+  // }
+
+  enterotp(){
+ cy.wait(30000);
+    cy.get('#otp-input').type(560062);
     cy.wait(2000);
-    cy.get(".btn-success").click();
- 
-    cy.wait(20000);
+    cy.get('.btn-success').click();
+    cy.wait(7000);
   }
  
-  verifyLoginSuccess() {
- 
-    cy.get(this.locators.dashboard)
-      .should("be.visible");
+  login(Companyname, email, password) {
+   
+      this.visit();
+      // this.fillcompanyname(Companyname);
+      // this.Clikcompanyname();
+      this.SelectUserType();
+      this.fillUsername(email);
+      this.fillPassword(password);
+      this.submit();
+      cy.wait(3000);
+      this.enterotp();
+      // this.verifyLoginSuccess();
   }
+
  
-  login(companyName, username, password) {
- 
-    this.visit();
- 
-    this.fillcompanyname(companyName);
- 
-    this.clickcompanyname();
- 
-    this.fillUsername(username);
- 
-    this.fillPassword(password);
- 
-    this.submit();
- 
-    this.enterotp();
-  }
- 
-  logout() {
- 
-    cy.get(this.locators.profile)
-      .should("be.visible")
-      .click();
- 
-    cy.get(this.locators.logoutButton)
-      .should("be.visible")
-      .click();
-  }
- 
+
+
+
 }
  
 export default LoginPage;

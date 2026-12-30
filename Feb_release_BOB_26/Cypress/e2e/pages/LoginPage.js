@@ -45,14 +45,23 @@ class LoginPage {
     }
   });
  
-  cy.wait(2000);
+  cy.wait(3000);
 }
  
 Clikcompanyname() {
-  cy.get(this.locators.ClickonCompanyName).contains("ENCollect").click();
+  cy.get(this.locators.ClickonCompanyName).click();
   cy.wait(1000);
 }
  
+SelectUserType(){
+
+  cy.get('#userType-0').click();
+  cy.wait(2000);
+
+
+}
+
+
   fillUsername(email) {
     
     cy.get(this.locators.usernameInput).type(email);
@@ -76,27 +85,23 @@ Clikcompanyname() {
   // }
 
   enterotp(){
-
+ cy.wait(30000);
     cy.get('#otp-input').type(560062);
-    cy.wait(1000);
+    cy.wait(2000);
     cy.get('.btn-success').click();
-    cy.wait(6000);
-     cy.get('body', { timeout: 5000 }).then(($body) => {
-  if ($body.find('button:contains("I Agree")').length > 0) {
-    cy.contains('button', 'I Agree').click();
-  }
-});   
+    cy.wait(7000);
   }
  
   login(Companyname, email, password) {
    
       this.visit();
-      this.fillcompanyname(Companyname);
-      this.Clikcompanyname();
+      // this.fillcompanyname(Companyname);
+      // this.Clikcompanyname();
+      this.SelectUserType();
       this.fillUsername(email);
       this.fillPassword(password);
       this.submit();
-      cy.wait(2000);
+      cy.wait(3000);
       this.enterotp();
       // this.verifyLoginSuccess();
   }

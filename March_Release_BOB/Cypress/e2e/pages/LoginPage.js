@@ -8,14 +8,13 @@ class LoginPage {
  
   visit() {
 
-    
     Cypress.on('uncaught:exception', (err, runnable) => {
       console.error('Uncaught exception:', err.message);
       console.error(err);
       // Returning false prevents Cypress from failing the test
       return false;
     });
-    
+   
     getBaseUrl().then((baseUrl) => {
       console.log('Visiting URL:', baseUrl);
       cy.visit(baseUrl);
@@ -25,16 +24,17 @@ class LoginPage {
   // fillcompanyname(Companyname) {
   //   //cy.get(this.locators.companynameInput).type(Companyname);
   //   cy.get(this.locators.companynameInput).type("ENCollect");
-  //   cy.wait(2000)
+  //   cy.wait(2000);
   // }
  
   // Clikcompanyname() {
-  //   cy.wait(1000);
+   
   //   cy.get(this.locators.ClickonCompanyName).click();
-  //   cy.wait(1000);
+  //   cy.wait(2000);
   // }
 
-   fillcompanyname(Companyname) {
+
+  fillcompanyname(Companyname) {
   cy.get(this.locators.companynameInput).then(($input) => {
     const currentValue = $input.val();
  
@@ -45,26 +45,36 @@ class LoginPage {
     }
   });
  
-  cy.wait(2000);
+  cy.wait(3000);
 }
  
 Clikcompanyname() {
-  cy.get(this.locators.ClickonCompanyName).contains("ENCollect").click();
+  cy.get(this.locators.ClickonCompanyName).click();
   cy.wait(1000);
 }
  
+SelectUserType(){
+
+  cy.get('#userType-0').click();
+  cy.wait(2000);
+
+
+}
+
+
   fillUsername(email) {
+    
     cy.get(this.locators.usernameInput).type(email);
-    cy.wait(1000);
+    cy.wait(2000);
   }
  
   fillPassword(password) {
+    
     cy.get(this.locators.passwordInput).type(password);
-    cy.wait(1000);
   }
  
   submit() {
-    cy.wait(1000)
+    cy.wait(2000);
     cy.get(this.locators.signinButton).click();
     cy.wait(2000);
   }
@@ -74,40 +84,29 @@ Clikcompanyname() {
   //   });
   // }
 
-   enterotp(){
-
+  enterotp(){
+ cy.wait(30000);
     cy.get('#otp-input').type(560062);
     cy.wait(2000);
     cy.get('.btn-success').click();
     cy.wait(7000);
-   cy.get('body', { timeout: 5000 }).then(($body) => {
-  if ($body.find('button:contains("I Agree")').length > 0) {
-    cy.contains('button', 'I Agree').click();
-  }
-});   
-
   }
  
   login(Companyname, email, password) {
    
       this.visit();
-      this.fillcompanyname(Companyname);
-      this.Clikcompanyname();
+      // this.fillcompanyname(Companyname);
+      // this.Clikcompanyname();
+      this.SelectUserType();
       this.fillUsername(email);
       this.fillPassword(password);
       this.submit();
-      cy.wait(2000);
+      cy.wait(3000);
       this.enterotp();
       // this.verifyLoginSuccess();
   }
 
-  // logout() {
-  //   // Implement logout functionality here
-  //   cy.wait(5000);
-  //   cy.get(this.locators.profile).click();
-  //   cy.get(this.locators.logoutButton).click(); // Example locator for logout button
-  //   cy.wait(2000); // Adjust wait time if necessary
-  // }
+ 
 
 
 

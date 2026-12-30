@@ -1,14 +1,14 @@
+
 {
   "login": {
-    "Companyname": "ENCollect",
-      "email": "staffautomationsix@yopmail.com",
-    "password": "123@qwQW" 
+    "Companyname": "Encollect",
+    "email": "AD1234",
+      "password": "123@asAS"
   },
   "login2": {
-    "Companyname": "ENCollect",
-      "email": "staffautomationsix@yopmail.com",
-    "password": "123@qwQW" 
+    "Companyname": "Encollect",
+     "email": "ADS1234",
+      "password": "123@asAS"
   }
-
-
-}
+  
+  }

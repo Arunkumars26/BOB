@@ -5,13 +5,13 @@ export const getBaseUrl = () => {
   // Load the fixture and modify the base URL dynamically based on the environment
   return cy.fixture('config').then((config) => {
     // Modify the baseUrl based on the environment (QA or UAT)
-    if (env === 'UAT') {  
-      config.baseUrl = 'https://entqa.sumeruentiger.com/scb/web/#/login';
+    if (env === 'UAT') {
+      
+       config.baseUrl = 'https://enttest.sumeruentiger.com/bobf8/web/#/login'; // UAT URL
     } else {
-      config.baseUrl = 'https://entqa.sumeruentiger.com/scb/web/#/login'; // QA URL
+      config.baseUrl = 'https://enttest.sumeruentiger.com/bobf8/web/#/login'; // QA URL
     }
    
     return config.baseUrl;
   });
 };
- 

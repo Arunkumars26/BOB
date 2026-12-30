@@ -1,19 +1,20 @@
+
 {
   "login": {
-    "Companyname": "ENCollect",
-     "email": "staffautomationsix@yopmail.com",
-    "password": "123@qwQW" 
+    "Companyname": "Encollect",
+    "email": "AD1234",
+      "password": "123@asAS"
   },
+  "login2": {
+    "Companyname": "Encollect",
+     "email": "ADS1234",
+      "password": "123@asAS"
+  },
+  "login3": {
+    "Companyname": "Encollect",
+     "email": "AD1234",
+      "password": "123@asAS"
 
- "login2":{
-   "Companyname": "ENCollect",
-     "email": "staffautomationsix@yopmail.com",
-    "password": "123@qwQW" 
-
- },
- "login3":{
-   "Companyname": "ENCollect",
- "email": "staffautomationsix@yopmail.com",
-    "password": "123@qwQW" 
- }
-}
+    }
+  
+  }
